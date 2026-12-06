@@ -20,4 +20,14 @@ public class HelloWorldController {
             @RequestParam(defaultValue = "World") String nombre) {
         return "***Hello ECS " + nombre + " !*** es el bien!ww!";
     }
+
+    @GetMapping("/sumar")
+    @Operation(summary = "Suma dos numeros", description = "Devuelve la suma de los parametros a y b.")
+    public double sumar(
+            @Parameter(description = "Primer numero", example = "2.5")
+            @RequestParam double a,
+            @Parameter(description = "Segundo numero", example = "4")
+            @RequestParam double b) {
+        return a + b;
+    }
 }
