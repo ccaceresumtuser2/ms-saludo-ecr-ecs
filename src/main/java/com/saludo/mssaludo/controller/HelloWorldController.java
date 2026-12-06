@@ -30,4 +30,14 @@ public class HelloWorldController {
             @RequestParam double b) {
         return a + b;
     }
+
+    @GetMapping("/restar")
+    @Operation(summary = "Resta dos numeros", description = "Devuelve el resultado de a menos b.")
+    public double restar(
+            @Parameter(description = "Minuendo", example = "10")
+            @RequestParam double a,
+            @Parameter(description = "Sustraendo", example = "4.5")
+            @RequestParam double b) {
+        return a - b;
+    }
 }
