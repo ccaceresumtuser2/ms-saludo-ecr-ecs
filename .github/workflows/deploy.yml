@@ -9,7 +9,7 @@ env:
   AWS_REGION: us-east-1
   ECR_REPOSITORY: mi-app
   ECS_CLUSTER: mi-cluster
-  ECS_SERVICE: mi-app-service
+  ECS_SERVICE: mi-app-task-service-czs3f3fd
 
 jobs:
   deploy:
